@@ -96,7 +96,7 @@ def main():
         dependencies = load_dependencies(file_path)
 
         print("\n===================================")
-        print("   OPEN SOURCE DEPENDENCY ANALYZER")
+        print("  DEPGUARD - DEPENDENCY RISK ANALYZER")
         print("===================================\n")
 
         print(f"Total dependencies: {len(dependencies)}")
