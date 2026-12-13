@@ -1,0 +1,18 @@
+{
+  "project_name": "demo-python-project",
+  "ecosystem": "PyPI",
+  "dependencies": [
+    {
+      "name": "requests",
+      "version": "2.31.0"
+    },
+    {
+      "name": "flask",
+      "version": "3.0.0"
+    },
+    {
+      "name": "numpy",
+      "version": "1.26.0"
+    }
+  ]
+}
